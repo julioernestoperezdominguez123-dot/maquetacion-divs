@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación con divs</title>
+        <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-straight/css/uicons-solid-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-straight/css/uicons-solid-straight.css'>
+
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <!-- COLOCA TU LOGO AQUÍ -->
+                <a href="index.html">
+                    <img src="img/ESCUDO CAFE.gif"  alt="Coloca tu logo aqui">
+                </a>
+            </div>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fi fi-sr-home-location-alt"></i>Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="#"><i class="fi fi-ss-user-headset"></i>Servicios ▾</a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Películas</a></li>
+                            <li><a href="#">Cronología</a></li>
+                            <li><a href="#">Actores Principales</a></li>
+                        </ul>
+                    </li>
+                   
+
+                    <li><a href="#"><i class="fi fi-sr-blueprint"></i>Proyectos</a></li>
+                    <li><a href="#"><i class="fi fi-ss-headset"></i>Contacto</a></li>
+                    <li><a href="Login (2).html" class="btn-login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="container" style="padding: 100px 0;">
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">Spider-Man</h1>
+        <p style="font-size: 1.2rem; max-width: 600px;">El Hombre Araña (o Spider-Man) es uno de los superhéroes más famosos del mundo, creado por Stan Lee y Steve Ditko para Marvel Comics. Su identidad secreta es Peter Parker, un joven ordinario que obtuvo poderes arácnidos tras ser mordido por una araña radioactiva.</p>
+        <!-- SECCIÓN DE NOTICIAS Y EVENTOS -->
+        <section class="seccion-info">
+            
+            <!-- FILA DE 2 CUADROS (Noticias Destacadas) -->
+            <h2 class="titulo-seccion">Datos</h2>
+            <div class="contenedor-dos">
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder"><img src="img/Lirios.jpg" alt="" srcset=""></div>
+                    <h3>Trama</h3>
+                    <p>La trama general de Spider-Man sigue a Peter Parker, un estudiante brillante pero tímido que adquiere habilidades arácnidas tras ser mordido por una araña. Su vida cambia trágicamente al ignorar un crimen, lo que resulta en la muerte de su tío Ben. Guiado por la lección de que "un gran poder conlleva una gran responsabilidad", dedica su vida a proteger Nueva York</p>
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder"><img src="img/Ramos Canasta.jpg" alt="" srcset=""></div>
+                    <h3>Factores Populares</h3>
+                    <p>La inmensa popularidad de Spider-Man se debe a su naturaleza humana y cercana. A diferencia de otros héroes ricos o todopoderosos, Peter Parker enfrenta problemas cotidianos, lo que permite que el público se identifique profundamente con él.</p>
+                    
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+            </div>
+
+            <!-- FILA DE 3 CUADROS (Eventos o Info Rápida) -->
+            <h2 class="titulo-seccion">Películas más Populares</h2>
+            <div class="contenedor-tres">
+    <!-- Cuadro con Imagen -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="img/spiderman 2.jpg" alt="" srcset="">
+        </div>
+        <h4>Spider-Man 2</h4>
+        <p>Año 2004</p>
+    </div>
+
+    <!-- Cuadro con Video -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <video controls>
+                <source src="img/Spiderman Video.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+        </div>
+        <h4>Spider-Man: No Way Home</h4>
+        <p>Año 2021</p>
+    </div>
+
+    <!-- Cuadro con Info Rápida (Solo texto si quieres) -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="img/spiderman 1.jpg" alt="Evento">
+        </div>
+        <h4>Spider-Man</h4>
+        <p>Año 2002</p>
+    </div>
+</div>
+</section>
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p>📍 Av. de los Emprendedores 404</p>
+                    <p>📞 +52 993 123 4567</p>
+                    <p>✉️ hola@tupagina.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ubicación</h4>
+                    <p>Villahermosa, Tabasco</p>
+                    <p>México, CP 86000</p>
+                    <a href="#">Ver en Google Maps</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Aviso de Privacidad</a></li>
+                        <li><a href="#">Soporte al Cliente</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Julio Ernesto Perez Dominguez. 3C. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
